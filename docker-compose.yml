@@ -1,0 +1,25 @@
+services:
+  db:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: htap-db:local
+    environment:
+      PORT: "8080"
+      DATA_DIR: /data
+      ROWSTORE_LIMIT_BYTES: "${ROWSTORE_LIMIT_BYTES:-67108864}"
+      SPILL_THRESHOLD: "${SPILL_THRESHOLD:-0.8}"
+      JAVA_OPTS: >-
+        -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:5005
+    ports:
+      # REST API
+      - "${DB_PORT:-8080}:8080"
+      # JDWP debug, только localhost
+      - "127.0.0.1:${DEBUG_PORT:-5005}:5005"
+    volumes:
+      - db-data:/data
+    restart: unless-stopped
+    stop_grace_period: 10s
+
+volumes:
+  db-data:

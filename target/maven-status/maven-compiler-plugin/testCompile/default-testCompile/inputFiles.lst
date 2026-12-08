@@ -1,0 +1,16 @@
+/Users/alwx/shardead_htap_db_2026/src/test/java/com/example/dbapp/MainWiringTest.java
+/Users/alwx/shardead_htap_db_2026/src/test/java/com/example/dbapp/cluster/impl/LocalGatewayTest.java
+/Users/alwx/shardead_htap_db_2026/src/test/java/com/example/dbapp/cluster/impl/StaticShardRouterTest.java
+/Users/alwx/shardead_htap_db_2026/src/test/java/com/example/dbapp/query/impl/LocalQueryEngineTest.java
+/Users/alwx/shardead_htap_db_2026/src/test/java/com/example/dbapp/replication/impl/SyncLogicalReplicatorTest.java
+/Users/alwx/shardead_htap_db_2026/src/test/java/com/example/dbapp/rest/impl/HttpRestServerTest.java
+/Users/alwx/shardead_htap_db_2026/src/test/java/com/example/dbapp/storage/buffer/impl/InMemorySharedBufferTest.java
+/Users/alwx/shardead_htap_db_2026/src/test/java/com/example/dbapp/storage/colstore/impl/DiskColumnStoreTest.java
+/Users/alwx/shardead_htap_db_2026/src/test/java/com/example/dbapp/storage/impl/HybridStorageImplTest.java
+/Users/alwx/shardead_htap_db_2026/src/test/java/com/example/dbapp/storage/impl/RecoveryServiceTest.java
+/Users/alwx/shardead_htap_db_2026/src/test/java/com/example/dbapp/storage/rowstore/impl/InMemoryRowStoreTest.java
+/Users/alwx/shardead_htap_db_2026/src/test/java/com/example/dbapp/storage/spill/impl/SpillWorkerImplTest.java
+/Users/alwx/shardead_htap_db_2026/src/test/java/com/example/dbapp/storage/spill/impl/WatermarkSpillPolicyTest.java
+/Users/alwx/shardead_htap_db_2026/src/test/java/com/example/dbapp/storage/wal/impl/FileWalTest.java
+/Users/alwx/shardead_htap_db_2026/src/test/java/com/example/dbapp/txn/impl/InMemoryClogTest.java
+/Users/alwx/shardead_htap_db_2026/src/test/java/com/example/dbapp/txn/impl/MvccTxnManagerTest.java

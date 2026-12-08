@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.example.dbapp.storage.colstore.impl.DiskColumnStoreTest
+-------------------------------------------------------------------------------
+Tests run: 36, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.053 s -- in com.example.dbapp.storage.colstore.impl.DiskColumnStoreTest

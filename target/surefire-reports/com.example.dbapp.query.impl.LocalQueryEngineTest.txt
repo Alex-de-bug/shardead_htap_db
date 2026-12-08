@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.example.dbapp.query.impl.LocalQueryEngineTest
+-------------------------------------------------------------------------------
+Tests run: 35, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.708 s -- in com.example.dbapp.query.impl.LocalQueryEngineTest
